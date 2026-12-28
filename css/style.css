@@ -1,0 +1,311 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f5f7fa;
+  color: #26364a;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+.topbar {
+  width: min(100% - 36px, 920px);
+  margin: 0 auto;
+  padding: 22px 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #183b63;
+  font-size: 19px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.brand-icon {
+  width: 30px;
+  height: 30px;
+  display: grid;
+  place-items: center;
+  border-radius: 9px;
+  background: #244f7b;
+  color: white;
+}
+
+nav {
+  display: flex;
+  gap: 8px;
+}
+
+nav a {
+  padding: 7px 12px;
+  border: 1px solid #dce4ed;
+  border-radius: 7px;
+  background: white;
+  color: #385675;
+  font-size: 13px;
+  text-decoration: none;
+}
+
+nav a[aria-current="page"] {
+  border-color: #244f7b;
+  background: #244f7b;
+  color: white;
+}
+
+.container {
+  width: min(100% - 32px, 720px);
+  margin: 18px auto 46px;
+}
+
+.intro {
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+.eyebrow {
+  margin: 0 0 7px;
+  color: #55799d;
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 1.5px;
+}
+
+.intro h1 {
+  margin: 0 0 8px;
+  color: #183b63;
+  font-size: clamp(27px, 5vw, 36px);
+  line-height: 1.2;
+}
+
+.intro > p:last-child {
+  max-width: 550px;
+  margin: 0 auto;
+  color: #6a7889;
+  font-size: 15px;
+}
+
+.faq-card {
+  padding: 24px 28px;
+  border: 1px solid #e1e7ef;
+  border-radius: 13px;
+  background: white;
+  box-shadow: 0 8px 25px rgba(31, 53, 79, 0.045);
+}
+
+.tablist {
+  display: flex;
+  gap: 5px;
+  margin-bottom: 22px;
+  padding: 5px;
+  border-radius: 9px;
+  background: #f0f4f8;
+}
+
+.tab {
+  flex: 1;
+  padding: 10px 12px;
+  border: 0;
+  border-radius: 7px;
+  background: transparent;
+  color: #52657b;
+  font: inherit;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.tab[aria-selected="true"] {
+  background: #244f7b;
+  color: white;
+}
+
+.panel h2,
+.native-group h2 {
+  margin: 0 0 3px;
+  color: #203f61;
+  font-size: 19px;
+}
+
+.panel-description {
+  margin: 0 0 12px;
+  color: #8190a1;
+  font-size: 13px;
+}
+
+.faq-item,
+details {
+  border-bottom: 1px solid #e9edf2;
+}
+
+.faq-item:last-child,
+details:last-child {
+  border-bottom: 0;
+}
+
+h3 {
+  margin: 0;
+  font-size: 15px;
+}
+
+.question,
+summary {
+  width: 100%;
+  padding: 15px 3px;
+  border: 0;
+  background: transparent;
+  color: #293b50;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  text-align: left;
+  cursor: pointer;
+}
+
+.question::after {
+  content: "+";
+  float: right;
+  margin-left: 12px;
+  color: #52779d;
+  font-size: 19px;
+  font-weight: normal;
+}
+
+.question[aria-expanded="true"]::after {
+  content: "−";
+}
+
+.question:hover,
+summary:hover {
+  color: #1d5b91;
+}
+
+.answer {
+  display: grid;
+  grid-template-rows: 0fr;
+  visibility: hidden;
+  transition: grid-template-rows 0.25s ease, visibility 0.25s ease;
+}
+
+.answer.open {
+  grid-template-rows: 1fr;
+  visibility: visible;
+}
+
+.answer > div {
+  min-height: 0;
+  overflow: hidden;
+}
+
+.answer p,
+details p {
+  margin: 0;
+  padding: 0 3px 15px;
+  color: #68798c;
+  font-size: 14px;
+}
+
+.native-group {
+  margin-bottom: 16px;
+}
+
+.native-group h2 {
+  margin-bottom: 8px;
+}
+
+summary {
+  display: list-item;
+}
+
+summary::marker {
+  color: #52779d;
+}
+
+.notice {
+  margin: 0 0 17px;
+  padding: 12px 15px;
+  border: 1px solid #dce6ef;
+  border-radius: 9px;
+  background: #eef4f9;
+  color: #52677d;
+  font-size: 13px;
+}
+
+.notice a {
+  color: #1d5b91;
+  font-weight: bold;
+}
+
+.support-note {
+  margin: 19px 0 0;
+  color: #7a8999;
+  font-size: 13px;
+  text-align: center;
+}
+
+footer {
+  padding: 18px 16px 26px;
+  color: #8793a1;
+  font-size: 12px;
+  text-align: center;
+}
+
+a:focus-visible,
+button:focus-visible,
+summary:focus-visible {
+  outline: 3px solid #d97736;
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+@media (max-width: 560px) {
+  .topbar {
+    align-items: flex-start;
+    flex-direction: column;
+    padding: 16px 0;
+  }
+
+  nav {
+    width: 100%;
+  }
+
+  nav a {
+    flex: 1;
+    text-align: center;
+  }
+
+  .container {
+    margin-top: 12px;
+  }
+
+  .faq-card {
+    padding: 17px;
+  }
+
+  .tab {
+    padding: 9px 5px;
+    font-size: 13px;
+  }
+
+  .question,
+  summary {
+    font-size: 13px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .answer {
+    transition: none;
+  }
+}

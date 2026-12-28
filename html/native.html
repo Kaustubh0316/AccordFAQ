@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AccordFAQ | Native FAQ</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index.html">
+      <span class="brand-icon" aria-hidden="true">?</span>
+      <span>AccordFAQ</span>
+    </a>
+    <nav aria-label="FAQ versions">
+      <a href="index.html">Custom FAQ</a>
+      <a href="native.html" aria-current="page">Native FAQ</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="intro">
+      <p class="eyebrow">NATIVE HTML VERSION</p>
+      <h1>Frequently asked questions</h1>
+      <p>This page uses HTML details and summary elements. No JavaScript is needed for the basic accordion.</p>
+    </section>
+
+    <p class="notice">This version places all topics on one page. The browser provides the expand-and-collapse behaviour.</p>
+
+    <section class="faq-card native-group">
+      <h2>Payments</h2>
+      <details name="payments"><summary>Which payment methods can I use?</summary><p>You can pay by UPI, debit card, credit card or net banking.</p></details>
+      <details name="payments"><summary>How long does a payment take to reach the biller?</summary><p>Most payments reach the biller at once. Some can take up to two working days.</p></details>
+      <details name="payments"><summary>What if money is deducted but the bill shows unpaid?</summary><p>Wait for two working days. If the bill is still unpaid, contact support with your transaction ID.</p></details>
+      <details name="payments"><summary>Can I set up automatic payments?</summary><p>Yes. Choose a bill, turn on AutoPay and set the highest amount that may be paid.</p></details>
+    </section>
+
+    <section class="faq-card native-group">
+      <h2>Account</h2>
+      <details name="account"><summary>How do I create an account?</summary><p>Select Sign Up, enter your mobile number and confirm it with the code we send.</p></details>
+      <details name="account"><summary>How do I reset my password?</summary><p>Select Forgot Password on the login page and follow the link sent to your email.</p></details>
+      <details name="account"><summary>Can I change my registered mobile number?</summary><p>Yes. Open Profile, select Edit and confirm the new number with a code.</p></details>
+      <details name="account"><summary>How do I close my account?</summary><p>Clear any pending payments, then send a closure request from the Profile page.</p></details>
+    </section>
+
+    <section class="faq-card native-group">
+      <h2>Security</h2>
+      <details name="security"><summary>Is my card information safe?</summary><p>Card details are encrypted while being sent, and we never store your CVV.</p></details>
+      <details name="security"><summary>What is two-step verification?</summary><p>After your password, you also enter a one-time code sent to your phone.</p></details>
+      <details name="security"><summary>How do I report a suspicious message?</summary><p>Do not open its links. Take a screenshot and send it to our support team.</p></details>
+      <details name="security"><summary>Will support ever ask for my OTP?</summary><p>No. Never share your OTP, PIN or password with anyone.</p></details>
+    </section>
+  </main>
+
+  <footer>AccordFAQ · Accessible help, made simple</footer>
+</body>
+</html>

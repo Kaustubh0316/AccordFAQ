@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AccordFAQ | Help Centre</title>
+  <link rel="stylesheet" href="/css/style.css">
+  <script src="/jss/script.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index.html">
+      <span class="brand-icon" aria-hidden="true">?</span>
+      <span>AccordFAQ</span>
+    </a>
+    <nav aria-label="FAQ versions">
+      <a href="index.html" aria-current="page">Custom FAQ</a>
+      <a href="native.html">Native FAQ</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="intro">
+      <p class="eyebrow">HELP CENTRE</p>
+      <h1>How can we help you?</h1>
+      <p>Find quick answers about payments, your account and security.</p>
+    </section>
+
+    <noscript>
+      <p class="notice">JavaScript is turned off. The custom tabs need JavaScript.
+        Please use the <a href="native.html">Native FAQ page</a>.</p>
+    </noscript>
+
+    <section id="help-centre" class="faq-card" aria-label="Frequently asked questions" hidden>
+      <div class="tablist" role="tablist" aria-label="Help topics">
+        <button class="tab" id="tab-payments" type="button" role="tab"
+          aria-controls="panel-payments" aria-selected="true" tabindex="0">Payments</button>
+        <button class="tab" id="tab-account" type="button" role="tab"
+          aria-controls="panel-account" aria-selected="false" tabindex="-1">Account</button>
+        <button class="tab" id="tab-security" type="button" role="tab"
+          aria-controls="panel-security" aria-selected="false" tabindex="-1">Security</button>
+      </div>
+
+      <section class="panel" id="panel-payments" role="tabpanel" aria-labelledby="tab-payments">
+        <h2>Payments</h2>
+        <p class="panel-description">Questions about making and tracking payments.</p>
+
+        <div class="faq-item">
+          <h3><button class="question" id="pay-q1" aria-expanded="false" aria-controls="pay-a1">Which payment methods can I use?</button></h3>
+          <div class="answer" id="pay-a1"><div><p>You can pay by UPI, debit card, credit card or net banking.</p></div></div>
+        </div>
+        <div class="faq-item">
+          <h3><button class="question" id="pay-q2" aria-expanded="false" aria-controls="pay-a2">How long does a payment take to reach the biller?</button></h3>
+          <div class="answer" id="pay-a2"><div><p>Most payments reach the biller at once. Some can take up to two working days.</p></div></div>
+        </div>
+        <div class="faq-item">
+          <h3><button class="question" id="pay-q3" aria-expanded="false" aria-controls="pay-a3">What if money is deducted but the bill shows unpaid?</button></h3>
+          <div class="answer" id="pay-a3"><div><p>Wait for two working days. If the bill is still unpaid, contact support with your transaction ID.</p></div></div>
+        </div>
+        <div class="faq-item">
+          <h3><button class="question" id="pay-q4" aria-expanded="false" aria-controls="pay-a4">Can I set up automatic payments?</button></h3>
+          <div class="answer" id="pay-a4"><div><p>Yes. Choose a bill, turn on AutoPay and set the highest amount that may be paid.</p></div></div>
+        </div>
+      </section>
+
+      <section class="panel" id="panel-account" role="tabpanel" aria-labelledby="tab-account" hidden>
+        <h2>Account</h2>
+        <p class="panel-description">Help with creating and managing your account.</p>
+
+        <div class="faq-item">
+          <h3><button class="question" id="acc-q1" aria-expanded="false" aria-controls="acc-a1">How do I create an account?</button></h3>
+          <div class="answer" id="acc-a1"><div><p>Select Sign Up, enter your mobile number and confirm it with the code we send.</p></div></div>
+        </div>
+        <div class="faq-item">
+          <h3><button class="question" id="acc-q2" aria-expanded="false" aria-controls="acc-a2">How do I reset my password?</button></h3>
+          <div class="answer" id="acc-a2"><div><p>Select Forgot Password on the login page and follow the link sent to your email.</p></div></div>
+        </div>
+        <div class="faq-item">
+          <h3><button class="question" id="acc-q3" aria-expanded="false" aria-controls="acc-a3">Can I change my registered mobile number?</button></h3>
+          <div class="answer" id="acc-a3"><div><p>Yes. Open Profile, select Edit and confirm the new number with a code.</p></div></div>
+        </div>
+        <div class="faq-item">
+          <h3><button class="question" id="acc-q4" aria-expanded="false" aria-controls="acc-a4">How do I close my account?</button></h3>
+          <div class="answer" id="acc-a4"><div><p>Clear any pending payments, then send a closure request from the Profile page.</p></div></div>
+        </div>
+      </section>
+
+      <section class="panel" id="panel-security" role="tabpanel" aria-labelledby="tab-security" hidden>
+        <h2>Security</h2>
+        <p class="panel-description">Learn how to protect your account and information.</p>
+
+        <div class="faq-item">
+          <h3><button class="question" id="sec-q1" aria-expanded="false" aria-controls="sec-a1">Is my card information safe?</button></h3>
+          <div class="answer" id="sec-a1"><div><p>Card details are encrypted while being sent, and we never store your CVV.</p></div></div>
+        </div>
+        <div class="faq-item">
+          <h3><button class="question" id="sec-q2" aria-expanded="false" aria-controls="sec-a2">What is two-step verification?</button></h3>
+          <div class="answer" id="sec-a2"><div><p>After your password, you also enter a one-time code sent to your phone.</p></div></div>
+        </div>
+        <div class="faq-item">
+          <h3><button class="question" id="sec-q3" aria-expanded="false" aria-controls="sec-a3">How do I report a suspicious message?</button></h3>
+          <div class="answer" id="sec-a3"><div><p>Do not open its links. Take a screenshot and send it to our support team.</p></div></div>
+        </div>
+        <div class="faq-item">
+          <h3><button class="question" id="sec-q4" aria-expanded="false" aria-controls="sec-a4">Will support ever ask for my OTP?</button></h3>
+          <div class="answer" id="sec-a4"><div><p>No. Never share your OTP, PIN or password with anyone.</p></div></div>
+        </div>
+      </section>
+    </section>
+
+    <p class="support-note">Still need help? Contact the customer support team.</p>
+  </main>
+
+  <footer>AccordFAQ · Accessible help, made simple</footer>
+</body>
+</html>
